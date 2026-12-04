@@ -516,7 +516,7 @@
                 data.forEach(fila => {
                     const tr = document.createElement("tr");
                     tr.innerHTML = `
-                        <td>${escaparHTML(formatearFecha(fila.fecha))}</td>
+                       <td>${escaparHTML(String(fila.fecha || "").split("T")[0].split("-").reverse().join("/"))}</td>
                         <td>${escaparHTML(fila.capilla)}</td>
                         <td>${escaparHTML(fila.taller)}</td>
                         <td>${escaparHTML(fila.unidad)} (${escaparHTML(fila.lider)})</td>
